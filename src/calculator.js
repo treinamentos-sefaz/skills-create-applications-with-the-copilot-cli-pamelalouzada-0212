@@ -17,22 +17,22 @@
  */
 
 // Adição: retorna a + b
-function add(a, b) {
+function addition(a, b) {
   return a + b;
 }
 
 // Subtração: retorna a - b
-function subtract(a, b) {
+function subtraction(a, b) {
   return a - b;
 }
 
 // Multiplicação: retorna a * b
-function multiply(a, b) {
+function multiplication(a, b) {
   return a * b;
 }
 
 // Divisão: retorna a / b; lança erro em caso de divisão por zero
-function divide(a, b) {
+function division(a, b) {
   if (b === 0) {
     throw new Error('Divisão por zero não é permitida.');
   }
@@ -40,15 +40,15 @@ function divide(a, b) {
 }
 
 const operations = {
-  add,
-  '+': add,
-  subtract,
-  '-': subtract,
-  multiply,
-  '*': multiply,
-  x: multiply,
-  divide,
-  '/': divide,
+  add: addition,
+  '+': addition,
+  subtract: subtraction,
+  '-': subtraction,
+  multiply: multiplication,
+  '*': multiplication,
+  x: multiplication,
+  divide: division,
+  '/': division,
 };
 
 function main(args) {
@@ -74,4 +74,4 @@ if (require.main === module) {
   main(process.argv.slice(2));
 }
 
-module.exports = { add, subtract, multiply, divide };
+module.exports = { addition, subtraction, multiplication, division };
